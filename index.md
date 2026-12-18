@@ -12,9 +12,10 @@ nav_exclude: true
 
 In UC Berkeley Data 100, students will explore the data science lifecycle, including question formulation, data collection and cleaning, exploratory data analysis and visualization, statistical inference and prediction​, and decision-making.​ This class will focus on quantitative critical thinking​ and key principles and techniques needed to carry out this cycle. These include languages for transforming, querying and analyzing data; algorithms for machine learning methods including regression, classification and clustering; principles behind creating informative data visualizations; statistical concepts of measurement error and prediction; and techniques for scalable data processing.
 
-## [Summer 2026 Frequently Asked Questions](faqs/su26)
+## [Spring 2027 Frequently Asked Questions](faqs/sp27)
 
 ## Offerings
+<!-- 1. [Spring 2027](sp27) -->
 1. [Fall 2026](fa26)
 1. [Summer 2026](su26)
 1. [Spring 2026](sp26)
